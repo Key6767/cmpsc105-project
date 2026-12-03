@@ -224,6 +224,7 @@ The observed difference in mean pledged amounts was:
 
 Observed difference= $$\bar{x}_{long}-\bar{x}_{short}$$
 
+---
 ![Comparative funding statistics for short and long
 campaigns](https://raw.githubusercontent.com/Key6767/cmpsc105-project/9fae798b07e5b7887b3185671d09d2c27e94b0d8/Main%20Analysis/Graphs/Comparativefundingstats.png)
 
